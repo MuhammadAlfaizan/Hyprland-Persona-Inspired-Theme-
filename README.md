@@ -150,6 +150,21 @@ sudo cp /etc/greetd/config.toml.bak-<date> /etc/greetd/config.toml
 sudo systemctl restart greetd
 ```
 
+# Hyprland Persona Inspired Theme
+
+## Screenshots
+### Desktop
+![Desktop](screenshots/Dekstop.png)
+
+### Search Apps
+![Search Apps](screenshots/Search Apps.png)
+
+### Login
+![Login](screenshots/Login.png)
+
+### Shutdown Menu
+![Shutdown Menu](screenshots/Shutdown Menu.png
+
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
