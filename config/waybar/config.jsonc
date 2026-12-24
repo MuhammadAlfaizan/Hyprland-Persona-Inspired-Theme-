@@ -1,0 +1,82 @@
+{
+  "battery": {
+    "format": "Bat {capacity}%",
+    "format-charging": "Chg {capacity}%",
+    "states": {
+      "critical": 12,
+      "warning": 25
+    }
+  },
+  "clock": {
+    "format": "{:%I:%M %p}",
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+  "custom/center": {
+    "exec": "python3 ~/.config/hyprland-blue/scripts/media.py --center",
+    "interval": 2,
+    "on-click": "playerctl play-pause",
+    "return-type": "json"
+  },
+  "custom/media": {
+    "exec": "python3 ~/.config/hyprland-blue/scripts/media.py",
+    "interval": 2,
+    "on-click": "playerctl play-pause",
+    "return-type": "json"
+  },
+  "custom/next": {
+    "format": "\u25b6\u25b6",
+    "on-click": "playerctl next",
+    "tooltip": false
+  },
+  "custom/prev": {
+    "format": "\u25c0\u25c0",
+    "on-click": "playerctl previous",
+    "tooltip": false
+  },
+  "custom/toggle": {
+    "exec": "python3 ~/.config/hyprland-blue/scripts/media.py --toggle",
+    "interval": 2,
+    "on-click": "playerctl play-pause",
+    "return-type": "json",
+    "tooltip": false
+  },
+  "height": 44,
+  "hyprland/workspaces": {
+    "format": "{id}",
+    "on-click": "activate"
+  },
+  "layer": "top",
+  "margin-left": 0,
+  "margin-right": 0,
+  "margin-top": 0,
+  "modules-center": [
+    "custom/center"
+  ],
+  "modules-left": [
+    "custom/media",
+    "custom/prev",
+    "custom/toggle",
+    "custom/next"
+  ],
+  "modules-right": [
+    "hyprland/workspaces",
+    "network",
+    "pulseaudio",
+    "battery",
+    "clock"
+  ],
+  "network": {
+    "format-disconnected": "Offline",
+    "format-ethernet": "Ethernet",
+    "format-wifi": "Wi-Fi {signalStrength}%",
+    "tooltip-format": "{ifname}: {ipaddr}"
+  },
+  "position": "top",
+  "pulseaudio": {
+    "format": "Vol {volume}%",
+    "format-muted": "Muted",
+    "on-click": "pavucontrol"
+  },
+  "spacing": 6,
+  "exclusive": true
+}

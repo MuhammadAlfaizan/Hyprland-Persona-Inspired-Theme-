@@ -1,0 +1,59 @@
+{
+  "custom/code": {
+    "format": "Code",
+    "on-click": "sh -c 'command -v code >/dev/null 2>&1 && exec code || exec codium'",
+    "tooltip": false
+  },
+  "custom/files": {
+    "format": "Files",
+    "on-click": "~/.config/hyprland-blue/scripts/open-files.sh ~",
+    "tooltip": false
+  },
+  "custom/launcher": {
+    "format": "Apps",
+    "on-click": "wofi --show drun",
+    "tooltip": false
+  },
+  "custom/music": {
+    "format": "Music",
+    "on-click": "sh -c 'command -v spotify >/dev/null 2>&1 && exec spotify || exec xdg-open https://open.spotify.com'",
+    "tooltip": false
+  },
+  "custom/term": {
+    "format": "Term",
+    "on-click": "kitty",
+    "tooltip": false
+  },
+  "custom/web": {
+    "format": "Web",
+    "on-click": "brave-browser",
+    "tooltip": false
+  },
+  "exclusive": true,
+  "height": 56,
+  "layer": "top",
+  "margin-bottom": 36,
+  "modules-center": [
+    "custom/launcher",
+    "custom/files",
+    "custom/web",
+    "custom/term",
+    "custom/code",
+    "custom/music",
+    "wlr/taskbar",
+    "custom/power"
+  ],
+  "position": "bottom",
+  "spacing": 4,
+  "wlr/taskbar": {
+    "icon-size": 24,
+    "on-click": "activate",
+    "on-click-middle": "close",
+    "spacing": 4
+  },
+  "custom/power": {
+    "format": "Power",
+    "on-click": "~/.config/hyprland-blue/scripts/power-menu.sh",
+    "tooltip": false
+  }
+}

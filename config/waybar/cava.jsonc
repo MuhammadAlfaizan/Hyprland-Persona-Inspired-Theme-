@@ -1,0 +1,19 @@
+{
+  "custom/cava": {
+    "escape": false,
+    "exec": "THEME_CAVA_BARS=110 python3 ~/.config/hyprland-blue/scripts/cava-bars.py",
+    "return-type": "json",
+    "tooltip": false
+  },
+  "exclusive": false,
+  "height": 28,
+  "layer": "bottom",
+  "margin-bottom": -92,
+  "margin-left": 0,
+  "margin-right": 0,
+  "position": "bottom",
+  "spacing": 0,
+  "modules-left": [
+    "custom/cava"
+  ]
+}

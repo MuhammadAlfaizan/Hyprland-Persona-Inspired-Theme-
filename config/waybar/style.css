@@ -1,0 +1,107 @@
+
+* {
+  font-family: "Cascadia Code", "Fira Code", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  border: none;
+  min-height: 0;
+}
+
+window#waybar {
+  background: #0a4db3;
+  color: #eaf6ff;
+  border-bottom: 1px solid #000000;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  padding: 5px 6px;
+}
+
+  border-radius: 9px;
+  padding: 5px 14px;
+  margin: 0;
+}
+
+  background: #eaf6ff;
+  color: #04245e;
+  border: 1px solid #000000;
+}
+
+  min-width: 250px;
+  padding: 5px 16px;
+}
+
+  min-width: 28px;
+  padding: 5px 8px;
+  font-size: 10px;
+}
+
+  background: #ffffff;
+}
+
+  background: #eaf6ff;
+  color: #04245e;
+  border: 1px solid #000000;
+}
+
+  background: #021a45;
+  color: #eaf6ff;
+  border: 1px solid #ffffff;
+  min-width: 760px;
+  padding: 5px 30px;
+}
+
+  color: #eaf6ff;
+}
+
+  background: #0a4db3;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+  padding: 3px 6px;
+}
+
+  border: none;
+  box-shadow: none;
+  color: #ffffff;
+  background: transparent;
+  padding: 2px 8px;
+  margin: 0 1px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+  color: #04245e;
+  background: #eaf6ff;
+}
+
+  color: #ffffff;
+  background: rgba(234, 246, 255, 0.22);
+}
+
+  background: #19b8e6;
+}
+
+  background: #ffd60a;
+}
+
+  background: #063a8f;
+}
+
+tooltip {
+  background: rgba(4, 36, 94, 0.97);
+  border: 1px solid #ffffff;
+  border-radius: 9px;
+}
+
+tooltip label {
+  color: #eaf6ff;
+  font-family: "Cascadia Code", monospace;
+  font-size: 12px;
+}
+
+
+

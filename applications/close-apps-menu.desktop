@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Close Apps Menu
+Comment=Close the apps menu without opening an application
+Exec=pkill -x wofi
+Icon=window-close
+Terminal=false
+Categories=Utility;
+Keywords=close;menu;apps;wofi;
+StartupNotify=false
