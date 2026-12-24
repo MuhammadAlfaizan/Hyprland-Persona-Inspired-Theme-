@@ -157,13 +157,13 @@ sudo systemctl restart greetd
 ![Desktop](screenshots/Dekstop.png)
 
 ### Search Apps
-![Search Apps](screenshots/Search Apps.png)
+![Search Apps](screenshots/Search_Apps.png)
 
 ### Login
 ![Login](screenshots/Login.png)
 
 ### Shutdown Menu
-![Shutdown Menu](screenshots/Shutdown Menu.png
+![Shutdown Menu](screenshots/Shutdown_Menu.png)
 
 ## License
 
