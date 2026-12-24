@@ -22,8 +22,6 @@ A blue, cyan, and yellow desktop theme for Hyprland with a floating top bar, a b
 - Recommended display resolution: 1920×1080 or similar
 - Internet connection for installing packages
 
-QEMU is not required. This setup can be installed directly on a laptop or desktop computer.
-
 Tested on Kali GNU/Linux Rolling with Hyprland Lua configuration at approximately 1920×962 in QEMU. On real hardware, battery, brightness, audio, and cursor behavior may work more normally than in a virtual machine.
 
 ## Compatibility
