@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install the Hyprland Blue desktop theme.
+# Install the Hyprland theme.
 # Usage: ./install.sh [--login|--no-login]
 # Existing configuration is backed up before anything is replaced.
 set -euo pipefail
