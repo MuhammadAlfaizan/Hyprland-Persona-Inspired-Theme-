@@ -84,7 +84,6 @@ These are not installed automatically:
 
 ```bash
 git clone https://github.com/MuhammadAlfaizan/Hyprland-Persona-Inspired-Theme-
-cd hyprland-blue-theme
 chmod +x install.sh
 ./install.sh
 ```
