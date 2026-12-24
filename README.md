@@ -168,11 +168,12 @@ sudo systemctl restart greetd
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
 Character artwork and other third-party assets are not covered by the MIT License and remain the property of their respective owners.
 
-## References
+## Reference
+
 - https://www.google.com/imgres?q=persona%205%20kali%20linux%20theme%20desktop&imgurl=https%3A%2F%2Fpreview.redd.it%2Fgnome-persona-5-x-nord-theme-v0-2ihc5hunp7ya1.png%3Fauto%3Dwebp%26s%3D48518493f414fd9ae0cb6ea611a6bb4151ffe35c&imgrefurl=https%3A%2F%2Fwww.reddit.com%2Fr%2Funixporn%2Fcomments%2F139o5f9%2Fgnome_persona_5_x_nord_theme%2F&docid=y5azPiIqwGqb6M&tbnid=W_aTR5z8J5ty1M&vet=12ahUKEwjF6aOqqOyYAxV62jgGHQAMKVgQnPAOegQIKhAA..i&w=1416&h=3197&hcb=2&ved=2ahUKEwjF6aOqqOyYAxV62jgGHQAMKVgQnPAOegQIKhAA
 
-## Credits
+## Credit
+
 Character artwork belongs to its respective owners. This is a fan-made theme and is not affiliated with or endorsed by the original creators.
