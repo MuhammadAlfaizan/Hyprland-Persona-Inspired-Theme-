@@ -1,4 +1,4 @@
-# Hyprland Blue Theme
+# Hyprland Persona Inspired Theme
 
 A blue, cyan, and yellow desktop theme for Hyprland with a floating top bar, a bottom dock, an audio visualizer, an application launcher, a custom power menu, and an optional animated greetd login screen.
 
@@ -149,7 +149,3 @@ If the login screen does not work, press `Ctrl+Alt+F2`, log in, restore the back
 sudo cp /etc/greetd/config.toml.bak-<date> /etc/greetd/config.toml
 sudo systemctl restart greetd
 ```
-
-## Screenshots
-
-Add screenshots to the `screenshots/` directory before publishing the repository.
